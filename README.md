@@ -6,7 +6,8 @@ in a multi-column green layout. See `about.md` for the feature list.
 ## Building
 Push to GitHub: the workflow in `.github/workflows/build.yml` builds for
 Windows, macOS, iOS and Android and uploads a combined `.geode` file as the
-"Build Output" artifact. Pushing a `v*` tag also publishes a release.
+"Build Output" artifact. A green build of `main` also publishes a GitHub
+release for the version in `mod.json`, if that version has no release yet.
 
 To build locally you need the [Geode SDK and CLI](https://docs.geode-sdk.org/getting-started/):
 
@@ -37,5 +38,5 @@ easier: safe mode then covers it automatically.
 
 ## Weekly updates
 `ROADMAP.md` is the queue: each week the next two features are built, checked
-off, added to `changelog.md`, the version in `mod.json` is bumped, and a tag
-is pushed so CI publishes the release.
+off, added to `changelog.md`, and the version in `mod.json` is bumped; CI then
+publishes the release on its own.
