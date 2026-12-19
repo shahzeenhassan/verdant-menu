@@ -2,6 +2,7 @@
 
 Every week, the next **two** unchecked features below are built, checked off,
 added to `changelog.md` and released as a new minor version (v1.1.0, v1.2.0, ...).
+Exception: the first weekly update (v1.0.0 -> v1.1.0) adds **twenty**.
 Add ideas to the end of the list at any time.
 
 Rules for every feature:
@@ -34,6 +35,26 @@ Rules for every feature:
 - [ ] Macro Record / Play (Replay)
 - [ ] Input Display (Labels) - show held buttons
 - [ ] Attempt Ghosts / Show Trajectory (Visual)
+- [ ] Hide Ground (Visual)
+- [ ] Hide Middle Ground (Visual)
+- [ ] Hide Background (Visual)
+- [ ] No Orb Rings (Visual) - no ring effect when hitting orbs
+- [ ] No Portal Lightning (Visual)
+- [ ] Hide Endscreen (Visual) - skip the level complete popup
+- [ ] Hide Complete Effects (Visual) - no fireworks at the end
+- [ ] No Pulse on Orbs / Pads (Visual)
+- [ ] Hide New Best (Visual) - no "New Best" popup
+- [ ] Swap Player Input (Player) - swap player 1 and player 2 controls (cheat)
+- [ ] Inverse Input (Player) - clicking releases and releasing clicks (cheat)
+- [ ] Auto Kill (Player) - die automatically at a chosen percent
+- [ ] Kill Player (Utility) - kill the player instantly
+- [ ] Uncomplete Level (Utility) - mark the current level as not completed
+- [ ] Force Low Detail (Optimize) - always use low detail mode
+- [ ] Unfocused FPS (Optimize) - lower FPS while the window is not focused
+- [ ] Show Touches (Visual) - draw a dot where you click
+- [ ] Gravity Arrow (Visual) - arrow showing which way gravity points
+- [ ] Coin Tracers (Visual) - lines from the player to secret coins
+- [ ] Hide Practice Buttons (Visual) - hide the checkpoint buttons on mobile
 
 ## Done
 - [x] v1.0.0: initial release
