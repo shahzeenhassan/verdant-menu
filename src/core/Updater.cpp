@@ -2,11 +2,8 @@
 //
 // On the main menu, once per game launch, checks whether a newer version is
 // out and asks "Update now" or "Later".
-// - Free version: reads the latest GitHub release; "Update now" downloads the
-//   new .geode into the mods folder and offers to restart.
-// - Premium version (built with VERDANT_PREMIUM): reads premium.json from the
-//   public repo; "Update now" opens the Gumroad page, where buyers download
-//   the new file from their library.
+// It reads the latest GitHub release; "Update now" downloads the new .geode
+// into the mods folder and offers to restart.
 
 #include "Options.hpp"
 
@@ -29,7 +26,7 @@ bool s_checked = false;
 
 struct UpdateInfo {
     std::string version;
-    std::string url;   // .geode download (free) or store page (premium)
+    std::string url;   // .geode download
     std::string notes;
 };
 
@@ -64,12 +61,7 @@ void offer(UpdateInfo info) {
     if (!latest || !(current < latest.unwrap())) return;
 
     std::string text = fmt::format(
-        "<cg>Verdant Menu{} {}</c> is out (you have {}).",
-#ifdef VERDANT_PREMIUM
-        " Premium",
-#else
-        "",
-#endif
+        "<cg>Verdant Menu {}</c> is out (you have {}).",
         info.version, current.toVString());
     if (!info.notes.empty()) {
         auto notes = info.notes.size() > 400 ? info.notes.substr(0, 400) + "..." : info.notes;
@@ -79,20 +71,12 @@ void offer(UpdateInfo info) {
     createQuickPopup("Update available", text, "Later", "Update now",
         [info = std::move(info)](auto, bool now) {
             if (!now) return;
-#ifdef VERDANT_PREMIUM
-            web::openLinkInBrowser(info.url);
-#else
             download(info);
-#endif
         });
 }
 
 void check() {
-#ifdef VERDANT_PREMIUM
-    auto url = fmt::format("https://raw.githubusercontent.com/{}/main/premium.json", kRepo);
-#else
     auto url = fmt::format("https://api.github.com/repos/{}/releases/latest", kRepo);
-#endif
     async::spawn(
         [url] { return web::WebRequest().userAgent("verdant-menu").get(url); },
         [](web::WebResponse res) {
@@ -101,11 +85,6 @@ void check() {
             if (!json) return;
             auto& j = json.unwrap();
             UpdateInfo info;
-#ifdef VERDANT_PREMIUM
-            info.version = j["version"].asString().unwrapOr("");
-            info.url = j["url"].asString().unwrapOr("");
-            info.notes = j["notes"].asString().unwrapOr("");
-#else
             info.version = j["tag_name"].asString().unwrapOr("");
             info.notes = j["body"].asString().unwrapOr("");
             if (auto assets = j["assets"].asArray()) {
@@ -117,7 +96,6 @@ void check() {
                     }
                 }
             }
-#endif
             if (info.version.empty() || info.url.empty()) return;
             offer(std::move(info));
         });

@@ -37,6 +37,6 @@ Pass `cheat = true` (5th argument of `Toggle`) for anything that makes a level
 easier: safe mode then covers it automatically.
 
 ## Weekly updates
-`ROADMAP.md` is the queue: each week the next two features are built, checked
+`ROADMAP.md` is the queue: each week the next seven features are built, checked
 off, added to `changelog.md`, and the version in `mod.json` is bumped; CI then
 publishes the release on its own.

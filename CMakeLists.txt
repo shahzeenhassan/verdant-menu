@@ -9,17 +9,11 @@ else()
 endif()
 set(CMAKE_CXX_VISIBILITY_PRESET hidden)
 
-project(VerdantMenu VERSION 1.0.1)
+project(VerdantMenu VERSION 1.0.2)
 
 file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS src/*.cpp)
 add_library(${PROJECT_NAME} SHARED ${SOURCES})
 
-# The premium edition is this same project plus a src/premium folder (kept in
-# a private repo). When that folder exists, build it in and turn on the
-# premium update checker.
-if (EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/src/premium)
-    target_compile_definitions(${PROJECT_NAME} PRIVATE VERDANT_PREMIUM=1)
-endif()
 
 if (NOT DEFINED ENV{GEODE_SDK})
     message(FATAL_ERROR "Unable to find Geode SDK! Please define GEODE_SDK environment variable to point to Geode")

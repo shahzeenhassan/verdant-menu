@@ -1,6 +1,6 @@
 # Weekly feature roadmap
 
-Every week, the next **two** unchecked features below are built, checked off,
+Every week, the next **seven** unchecked features below are built, checked off,
 added to `changelog.md` and released as a new minor version (v1.1.0, v1.2.0, ...).
 Exception: the first weekly update (to v1.1.0) adds **twenty**.
 Add ideas to the end of the list at any time.
@@ -56,5 +56,32 @@ Rules for every feature:
 - [ ] Coin Tracers (Visual) - lines from the player to secret coins
 - [ ] Hide Practice Buttons (Visual) - hide the checkpoint buttons on mobile
 
+- [ ] Rainbow Wave Trail (Player)
+- [ ] Custom Icon Glow (Player) - pick a glow color
+- [ ] Speedhack Hotkeys (Global) - keys to raise / lower game speed
+- [ ] Practice Auto-Checkpoints (Practice) - place a checkpoint every N seconds
+- [ ] Death Replay Marker (Visual) - mark where you died last attempt
+- [ ] Run Graph (Labels) - small chart of your last 20 runs
+- [ ] Level Stats Panel (Labels) - stars, difficulty, object count
+- [ ] Hitbox Colors (Visual) - choose hitbox colors
+- [ ] Click Sounds (Player) - play a click sound on each input
+- [ ] Custom Label Text (Labels) - show your own text
+- [ ] Label Rainbow (Labels) - rainbow label text
+- [ ] CPS Graph (Labels)
+- [ ] Session Best Popup (Visual) - popup when you beat your session best
+- [ ] Attempt Counter Reset (Utility)
+- [ ] Practice Run Timer splits (Labels)
+- [ ] Menu Themes (Global) - extra menu color themes
+- [ ] Per-level Notes (Utility) - write notes for each level
+- [ ] Favorite Levels list (Utility)
+- [ ] Startup Sound Mute (Optimize)
+- [ ] Auto Quality on Low FPS (Optimize)
+- [ ] Death Heatmap bar (Visual) - deaths drawn on the progress bar
+- [ ] Jump Counter per Run history (Labels)
+- [ ] Unlimited Practice Checkpoints display (Practice)
+- [ ] Trail Length control (Player)
+- [ ] Noclip Death Flash (Visual) - screen tint when noclip saves you
+
 ## Done
 - [x] v1.0.0: initial release
+- [x] v1.0.2: Rainbow Icons, Quick Restart, Attempt Timer, Death Tracker, Session Summary
