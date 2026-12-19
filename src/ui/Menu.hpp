@@ -15,8 +15,16 @@ void draw();
 
 } // namespace verdant::menu
 
+#include <functional>
+
+class PlayLayer;
+
 namespace verdant::labels {
 
 void draw();
+
+// Adds an extra line provider to the labels overlay. It is called inside the
+// overlay window, after the built-in labels, while a level is open.
+void addExtra(std::function<void(PlayLayer*)> drawer);
 
 } // namespace verdant::labels

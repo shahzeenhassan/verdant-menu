@@ -57,6 +57,15 @@ namespace verdant {
 float currentPercent(PlayLayer* pl) { return percentOf(pl); }
 }
 
+static std::vector<std::function<void(PlayLayer*)>>& extraDrawers() {
+    static std::vector<std::function<void(PlayLayer*)>> drawers;
+    return drawers;
+}
+
+void verdant::labels::addExtra(std::function<void(PlayLayer*)> drawer) {
+    extraDrawers().push_back(std::move(drawer));
+}
+
 void verdant::labels::draw() {
     float const fps = currentFps();
     auto* pl = PlayLayer::get();
@@ -109,6 +118,7 @@ void verdant::labels::draw() {
         std::strftime(buf, sizeof(buf), "%H:%M:%S", std::localtime(&now));
         line(buf);
     }
+    for (auto& drawer : extraDrawers()) drawer(pl);
 
     ImGui::PopStyleVar();
     ImGui::PopFont();
