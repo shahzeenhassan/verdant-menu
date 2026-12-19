@@ -2,7 +2,7 @@
 
 Every week, the next **two** unchecked features below are built, checked off,
 added to `changelog.md` and released as a new minor version (v1.1.0, v1.2.0, ...).
-Exception: the first weekly update (v1.0.0 -> v1.1.0) adds **twenty**.
+Exception: the first weekly update (to v1.1.0) adds **twenty**.
 Add ideas to the end of the list at any time.
 
 Rules for every feature:

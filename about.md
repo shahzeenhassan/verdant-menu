@@ -19,4 +19,6 @@ Press **Tab** to open it (you can change the key in the menu). On phones, tap th
 When any cheat is on (noclip, speedhack, jump hack, auto clicker, no mirror), that attempt is played as a test run: no progress, new bests, completions or rewards are saved. The cheat indicator label shows a red dot when this is the case.
 
 ## Updates
-Two new features every week. See the changelog.
+Two new features every week. The main menu tells you when an update is out, and can install it for you.
+
+**Verdant Menu Premium** gets five new features every week. Get it on Gumroad (link coming soon).
