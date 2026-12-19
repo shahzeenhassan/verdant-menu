@@ -1,0 +1,21 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "verdantteam.verdant-menu",
+	"name": "Verdant Menu",
+	"version": "v1.0.0",
+	"developer": "Verdant Team",
+	"description": "An all-in-one mod menu: noclip, speedhack, hitboxes, labels, practice tools and more. Two new features every week.",
+	"tags": ["gameplay", "utility", "interface", "cheat"],
+	"resources": {
+		"files": ["resources/DroidSans.ttf"]
+	},
+	"links": {
+		"source": "https://github.com/OWNER/verdant-menu"
+	}
+}

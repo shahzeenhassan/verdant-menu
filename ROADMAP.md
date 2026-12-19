@@ -1,0 +1,39 @@
+# Weekly feature roadmap
+
+Every week, the next **two** unchecked features below are built, checked off,
+added to `changelog.md` and released as a new minor version (v1.1.0, v1.2.0, ...).
+Add ideas to the end of the list at any time.
+
+Rules for every feature:
+- One `Toggle` (plus optional child values) declared in a file under `src/hacks/`.
+- Anything that makes a level easier is created with `cheat = true`, so safe mode covers it.
+- Only hook functions that `geode-sdk/bindings` binds on every platform (Windows, macOS, iOS, Android), or guard with `#ifdef`.
+
+## Queue
+- [ ] Force Platformer (Player) - play any level in platformer mode (cheat)
+- [ ] Hide Attempts (Visual) - hide the attempt counter in levels
+- [ ] Freeze Attempts (Practice) - attempts don't go up
+- [ ] No Glow (Optimize) - hide object glow for more FPS
+- [ ] Solid Wave Trail (Player) - wave trail without the blending
+- [ ] No Trail / Always Trail (Player)
+- [ ] Hide Pause Button (Visual)
+- [ ] Hide Progress Bar (Visual)
+- [ ] StartPos Switcher (Practice) - cycle start positions with arrow keys (cheat)
+- [ ] Mute Sound Effects (Player)
+- [ ] Pause Countdown (Global) - 3-2-1 before resuming
+- [ ] Instant Complete (Utility) - finish the level instantly (cheat)
+- [ ] Accurate Percentage (Visual) - decimals on GD's own percentage label
+- [ ] No Pulse (Visual) - stop objects pulsing to the music
+- [ ] Hide Testmode (Visual) - hide the "Testmode" text with start positions
+- [ ] Unlock Shops / Vaults bypass (Bypass)
+- [ ] Copy Hack (Creator) - copy any online level
+- [ ] Free Scroll (Creator) - scroll past the editor's limits
+- [ ] Hide Editor UI (Creator)
+- [ ] Zoom Bypass (Creator)
+- [ ] Frame Stepper (Practice) - advance the game one frame at a time
+- [ ] Macro Record / Play (Replay)
+- [ ] Input Display (Labels) - show held buttons
+- [ ] Attempt Ghosts / Show Trajectory (Visual)
+
+## Done
+- [x] v1.0.0: initial release
