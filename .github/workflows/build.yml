@@ -79,6 +79,16 @@ jobs:
             echo "exists=false" >> "$GITHUB_OUTPUT"
           fi
 
+      # Release notes are only this version's section of changelog.md.
+      - name: Release notes
+        if: github.ref == 'refs/heads/main' && steps.version.outputs.exists == 'false'
+        run: |
+          awk -v v="${{ steps.version.outputs.tag }}" '
+            /^## / { if (found) exit; if (index($0, "## " v) == 1) { found = 1; next } }
+            found { print }
+          ' src/changelog.md > notes.md
+          cat notes.md
+
       - name: Release
         if: github.ref == 'refs/heads/main' && steps.version.outputs.exists == 'false'
         uses: softprops/action-gh-release@v2
@@ -86,5 +96,5 @@ jobs:
           tag_name: ${{ steps.version.outputs.tag }}
           target_commitish: ${{ github.sha }}
           name: Verdant Menu ${{ steps.version.outputs.tag }}
-          body_path: src/changelog.md
+          body_path: notes.md
           files: ${{ steps.build.outputs.build-output }}/*.geode
