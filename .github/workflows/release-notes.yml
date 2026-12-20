@@ -1,0 +1,32 @@
+name: Sync release notes
+
+# Keeps every GitHub release's description equal to its own section of
+# changelog.md (and nothing else).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [changelog.md, .github/workflows/release-notes.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update release descriptions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for tag in $(gh release list --repo "$GITHUB_REPOSITORY" --limit 200 --json tagName -q '.[].tagName'); do
+            awk -v v="$tag" '
+              /^## / { if (found) exit; if (index($0, "## " v) == 1) { found = 1; next } }
+              found { print }
+            ' changelog.md > notes.md
+            if [ -s notes.md ]; then
+              gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --notes-file notes.md
+              echo "Updated $tag"
+            fi
+          done
