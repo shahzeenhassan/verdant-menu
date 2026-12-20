@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.1.0 - 20 new features
+- Player: Force Platformer, Solid Wave Trail, No Trail, Swap Player Input, Auto Kill
+- Visual: Hide Attempts, Hide Pause Button, Hide Progress Bar, Accurate Percentage, Hide Testmode, Hide Ground, Hide Middle Ground, Hide Background, Hide New Best, Show Touches
+- Practice: Freeze Attempts, StartPos Switcher (Left/Right arrows)
+- Labels: Input Display
+- Utility: Kill Player, Instant Complete
+
 ## v1.0.2
 - New: Rainbow Icons (Player) with adjustable speed.
 - New: Quick Restart (Global): press R in a level to restart.

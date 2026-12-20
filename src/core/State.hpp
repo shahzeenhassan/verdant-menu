@@ -17,6 +17,12 @@ struct State {
     int framesDead = 0;
     bool diedThisFrame = false;
 
+    // Set while a feature kills the player on purpose, so noclip lets it through.
+    bool forceKill = false;
+
+    // Held buttons for the input display: [player][button 1..3].
+    bool held[2][4] = {};
+
     // Clicks per second: timestamps of recent presses.
     std::deque<std::chrono::steady_clock::time_point> clicks;
     int totalClicks = 0;

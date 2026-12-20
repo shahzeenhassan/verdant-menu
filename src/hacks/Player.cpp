@@ -33,7 +33,7 @@ Toggle hidePlayer("hide-player", "Hide Player", P, "Makes the icons invisible.")
 
 class $modify(VerdantPlayerPL, PlayLayer) {
     void destroyPlayer(PlayerObject* player, GameObject* object) {
-        if (noclip && object != m_anticheatSpike) {
+        if (noclip && object != m_anticheatSpike && !State::get().forceKill) {
             bool const isP1 = player == m_player1;
             if ((isP1 && noclipP1) || (!isP1 && noclipP2)) {
                 State::get().diedThisFrame = true;
