@@ -6,6 +6,9 @@
 #include <Geode/modify/CCParticleSystemQuad.hpp>
 #include <Geode/modify/CCScheduler.hpp>
 #include <Geode/modify/PlayLayer.hpp>
+#include <imgui.h>
+
+#include <cmath>
 
 using namespace geode::prelude;
 using namespace verdant;
@@ -20,6 +23,7 @@ IntValue fpsValue("unlock-fps-value", "FPS", Category::Display, "Target frame ra
 
 Toggle speedhack("speedhack", "Speedhack", Category::Speedhack, "Speeds the game up or slows it down.", false);
 FloatValue speedValue("speedhack-value", "Speed", Category::Speedhack, "Game speed. Anything but 1x turns safe mode on.", 1.f, 0.1f, 4.f, "%.2fx");
+Toggle speedKeys("speedhack-keys", "Speedhack Hotkeys", Category::Speedhack, "Press - and = to lower or raise the game speed by 0.1x. Turns the speedhack on.");
 Toggle audioPitch("speedhack-audio", "Audio Pitch", Category::Speedhack, "Music speeds up and slows down with the game.", false, true);
 
 Toggle noParticles("no-particles", "No Particles", Category::Optimize, "Hides all particle effects, for more FPS.");
@@ -46,6 +50,17 @@ void applyPitch() {
 }
 
 $execute {
+    KeyboardInputEvent().listen([](KeyboardInputData& evt) {
+        if (!speedKeys || evt.action == KeyboardInputData::Action::Release) return false;
+        if (evt.key != KEY_OEMMinus && evt.key != KEY_OEMPlus) return false;
+        if (ImGui::GetCurrentContext() && ImGui::GetIO().WantTextInput) return false;
+        float const step = evt.key == KEY_OEMPlus ? 0.1f : -0.1f;
+        speedValue.set(std::round((speedValue.get() + step) * 10.f) / 10.f);
+        speedhack.set(true);
+        Notification::create(fmt::format("Speed {:.1f}x", speedValue.get()), NotificationIcon::Info, 0.6f)->show();
+        return true;
+    }).leak();
+
     // Options load while the game is still starting, so apply changes on the
     // next main-thread tick, once the director and audio engine exist.
     unlockFps.onChange([](bool) { queueInMainThread([] { applyFps(); }); });

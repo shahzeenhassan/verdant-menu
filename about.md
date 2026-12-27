@@ -5,14 +5,14 @@ An all-in-one mod menu for Geometry Dash, with a clean green look.
 Press **Tab** to open it (you can change the key in the menu). On phones, tap the green **V** button.
 
 ## Features
-- **Player:** Noclip, Jump Hack, Auto Clicker, Hide Player, Rainbow Icons, Force Platformer, Solid Wave Trail, No Trail, Swap Player Input, Auto Kill
-- **Practice:** Auto Practice, Respawn Time, Practice Music, Freeze Attempts, StartPos Switcher
-- **Visual:** Show Hitboxes, Hitboxes on Death, No Shake, No Mirror, No Death Effect, No Respawn Blink, Hide Attempts, Hide Pause Button, Hide Progress Bar, Accurate Percentage, Hide Testmode, Hide Ground, Hide Middle Ground, Hide Background, Hide New Best, Show Touches
-- **Labels:** Attempt Timer, Death Tracker, Session Summary, Input Display, FPS, CPS, Percentage, Attempts, Jumps, Noclip Accuracy, Noclip Deaths, Best Run, Level Name, Session Time, Clock, Cheat Indicator
+- **Player:** Noclip, Jump Hack, Auto Clicker, Hide Player, Rainbow Icons, Force Platformer, Solid Wave Trail, No Trail, Swap Player Input, Auto Kill, Mute Sound Effects
+- **Practice:** Auto Practice, Respawn Time, Practice Music, Freeze Attempts, StartPos Switcher, Auto Checkpoints
+- **Visual:** Show Hitboxes, Hitboxes on Death, No Shake, No Mirror, No Death Effect, No Respawn Blink, Hide Attempts, Hide Pause Button, Hide Progress Bar, Accurate Percentage, Hide Testmode, Hide Ground, Hide Middle Ground, Hide Background, Hide New Best, Show Touches, Hide Practice Buttons
+- **Labels:** Attempt Timer, Death Tracker, Session Summary, Input Display, Level Stats, Gravity Arrow, FPS, CPS, Percentage, Attempts, Jumps, Noclip Accuracy, Noclip Deaths, Best Run, Level Name, Session Time, Clock, Cheat Indicator
 - **Global:** Safe Mode, Hide Pause Menu, No Transition, Quick Restart (R)
-- **Display:** Unlock FPS, Speedhack with audio pitch
+- **Display:** Unlock FPS, Speedhack with audio pitch and hotkeys
 - **Bypass:** Unlock Icons, Character Filter Bypass
-- **Optimize:** No Particles
+- **Optimize:** No Particles, No Glow
 - **Utility:** Restart Level, Open Save Folder, Reset All Options, Restart Game, Kill Player, Instant Complete
 
 ## Safe mode

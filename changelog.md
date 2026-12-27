@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.0
+- Player: Mute Sound Effects
+- Visual: Hide Practice Buttons
+- Practice: Auto Checkpoints (every few seconds, you choose)
+- Labels: Level Stats, Gravity Arrow
+- Speedhack: Hotkeys (- and = change the speed)
+- Optimize: No Glow
+
 ## v1.1.0 - 20 new features
 - Player: Force Platformer, Solid Wave Trail, No Trail, Swap Player Input, Auto Kill
 - Visual: Hide Attempts, Hide Pause Button, Hide Progress Bar, Accurate Percentage, Hide Testmode, Hide Ground, Hide Middle Ground, Hide Background, Hide New Best, Show Touches

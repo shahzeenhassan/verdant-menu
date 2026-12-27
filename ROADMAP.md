@@ -11,13 +11,6 @@ Rules for every feature:
 - Only hook functions that `geode-sdk/bindings` binds on every platform (Windows, macOS, iOS, Android), or guard with `#ifdef`.
 
 ## Queue
-- [ ] No Glow (Optimize) - hide object glow for more FPS
-- [ ] Always Trail (Player)
-- [ ] Mute Sound Effects (Player)
-- [ ] Pause Countdown (Global) - 3-2-1 before resuming
-- [ ] No Pulse (Visual) - stop objects pulsing to the music
-- [ ] Unlock Shops / Vaults bypass (Bypass)
-- [ ] Copy Hack (Creator) - copy any online level
 - [ ] Free Scroll (Creator) - scroll past the editor's limits
 - [ ] Hide Editor UI (Creator)
 - [ ] Zoom Bypass (Creator)
@@ -33,17 +26,12 @@ Rules for every feature:
 - [ ] Uncomplete Level (Utility) - mark the current level as not completed
 - [ ] Force Low Detail (Optimize) - always use low detail mode
 - [ ] Unfocused FPS (Optimize) - lower FPS while the window is not focused
-- [ ] Gravity Arrow (Visual) - arrow showing which way gravity points
 - [ ] Coin Tracers (Visual) - lines from the player to secret coins
-- [ ] Hide Practice Buttons (Visual) - hide the checkpoint buttons on mobile
 
 - [ ] Rainbow Wave Trail (Player)
 - [ ] Custom Icon Glow (Player) - pick a glow color
-- [ ] Speedhack Hotkeys (Global) - keys to raise / lower game speed
-- [ ] Practice Auto-Checkpoints (Practice) - place a checkpoint every N seconds
 - [ ] Death Replay Marker (Visual) - mark where you died last attempt
 - [ ] Run Graph (Labels) - small chart of your last 20 runs
-- [ ] Level Stats Panel (Labels) - stars, difficulty, object count
 - [ ] Hitbox Colors (Visual) - choose hitbox colors
 - [ ] Click Sounds (Player) - play a click sound on each input
 - [ ] Custom Label Text (Labels) - show your own text
@@ -64,6 +52,15 @@ Rules for every feature:
 - [ ] Noclip Death Flash (Visual) - screen tint when noclip saves you
 
 ## Done
+- [x] v1.2.0: No Glow, Mute Sound Effects, Hide Practice Buttons, Auto Checkpoints, Level Stats, Gravity Arrow, Speedhack Hotkeys
 - [x] v1.0.0: initial release
 - [x] v1.1.0: Force Platformer, Solid Wave Trail, No Trail, Swap Player Input, Auto Kill, Hide Attempts, Hide Pause Button, Hide Progress Bar, Accurate Percentage, Hide Testmode, Hide Ground, Hide Middle Ground, Hide Background, Hide New Best, Show Touches, Freeze Attempts, StartPos Switcher, Input Display, Kill Player, Instant Complete
 - [x] v1.0.2: Rainbow Icons, Quick Restart, Attempt Timer, Death Tracker, Session Summary
+
+## Skipped
+- Always Trail: GD turns the trail on and off itself; forcing it needs in-game testing
+- Pause Countdown: pausing interacts with GD's scheduler; needs in-game testing
+- No Pulse: no clean hook found for the pulse values
+- Unlock Shops / Vaults bypass: touches many save-data checks; too risky
+- Copy Hack: left out to respect creators' copy settings
+- No Pulse: no clean hook found for the pulse values
