@@ -15,12 +15,15 @@ jobs:
         - name: Windows
           os: windows-latest
 
-        - name: macOS
-          os: macos-15-intel
-
-        - name: iOS
-          os: macos-15-intel
-          target: iOS
+        # macOS and iOS are paused: GitHub could not find Mac runners on
+        # Dec 27 (jobs cancelled 4 times). To bring them back, restore these
+        # two entries and the "mac" and "ios" lines in mod.json.
+        # - name: macOS
+        #   os: macos-latest
+        #
+        # - name: iOS
+        #   os: macos-latest
+        #   target: iOS
 
         - name: Android32
           os: ubuntu-latest

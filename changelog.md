@@ -7,6 +7,7 @@
 - Labels: Level Stats, Gravity Arrow
 - Speedhack: Hotkeys (- and = change the speed)
 - Optimize: No Glow
+- This update is for Windows and Android only. GitHub had no Mac build machines available; macOS and iOS come back next update.
 
 ## v1.1.0 - 20 new features
 - Player: Force Platformer, Solid Wave Trail, No Trail, Swap Player Input, Auto Kill
