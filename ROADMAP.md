@@ -63,4 +63,3 @@ Rules for every feature:
 - No Pulse: no clean hook found for the pulse values
 - Unlock Shops / Vaults bypass: touches many save-data checks; too risky
 - Copy Hack: left out to respect creators' copy settings
-- No Pulse: no clean hook found for the pulse values
