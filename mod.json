@@ -2,11 +2,13 @@
 	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
-		"android": "2.2091"
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
 	"id": "shahzeenhassan.verdant-menu",
 	"name": "Verdant Menu",
-	"version": "v1.2.0",
+	"version": "v1.3.0",
 	"developer": "shahzeenhassan",
 	"description": "An all-in-one mod menu: noclip, speedhack, hitboxes, labels, practice tools and more. Two new features every week.",
 	"tags": ["gameplay", "utility", "interface", "cheat"],

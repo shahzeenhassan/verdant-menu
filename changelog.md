@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.3.0
+- Player: Custom Icon Glow (pick the color)
+- Visual: No Orb Rings, Death Marker (red X where you last died), Session Best Popup
+- Labels: Run Graph, CPS Graph, Label Rainbow
+- macOS and iOS are back.
+
 ## v1.2.0
 - Player: Mute Sound Effects
 - Visual: Hide Practice Buttons
